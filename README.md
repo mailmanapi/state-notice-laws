@@ -5,7 +5,7 @@ Four tables of U.S. state law, one row for each of the 50 states and D.C. Every 
 | Table | What it answers | States with a rule |
 | --- | --- | --- |
 | [security-deposit-return](data/security-deposit-return.csv) | How long a landlord has to return a deposit or list what they keep | 51. In Kentucky and Tennessee the law gives no number of days |
-| [rent-increase-notice](data/rent-increase-notice.csv) | How much written notice comes before a rent increase, or before a monthly rental ends | 24 about the rent, 27 about ending a monthly rental |
+| [rent-increase-notice](data/rent-increase-notice.csv) | How much written notice comes before a rent increase, or before a monthly rental ends | 24 about the rent, 25 about ending a monthly rental |
 | [final-paycheck](data/final-paycheck.csv) | When the last pay is due after being fired and after quitting | 42 |
 | [landlord-repair-duty](data/landlord-repair-duty.csv) | Which law says a landlord keeps a rental fit to live in | 35 |
 
@@ -18,6 +18,7 @@ Each one is there as CSV and as JSON, with the same fields.
 - **`rent-increase-notice` mixes two kinds of law, and `law_covers` tells them apart.** Some states have a law about raising the rent. The others only have one about ending a monthly rental.
 - **Cities and counties can have their own rules.** They aren't in here.
 - **`source_url` is the state's own site where we could read it there**, and FindLaw's copy where we couldn't. `source_text_dated` gives the date of the copy when it's older than this year.
+- **`to_check` says what we couldn't settle**, for example a copy that may not have the latest change. Read it before you rely on a row.
 
 Every row was read on the day in `read_on`. The first read of all four was December 27, 2026.
 
