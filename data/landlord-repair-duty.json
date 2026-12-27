@@ -2,10 +2,10 @@
  {
   "state": "Alabama",
   "code": "AL",
-  "landlord_must": null,
-  "citation": null,
-  "source_url": null,
-  "statute_words": null,
+  "landlord_must": "make the repairs needed to keep the home in a habitable condition",
+  "citation": "Code of Alabama section 35-9A-204",
+  "source_url": "https://law.justia.com/codes/alabama/title-35/chapter-9a/article-2/section-35-9a-204/",
+  "statute_words": "make all repairs and do whatever is necessary to put and keep the premises in a habitable condition",
   "to_check": null,
   "read_on": "2026-12-27"
  },
@@ -102,10 +102,10 @@
  {
   "state": "Georgia",
   "code": "GA",
-  "landlord_must": null,
-  "citation": null,
-  "source_url": null,
-  "statute_words": null,
+  "landlord_must": "keep the premises in repair",
+  "citation": "O.C.G.A. section 44-7-13",
+  "source_url": "https://law.justia.com/codes/georgia/title-44/chapter-7/article-1/section-44-7-13/",
+  "statute_words": "The landlord shall keep the premises in repair and shall be liable for all substantial improvements placed upon the premises by such landlord’s consent.",
   "to_check": null,
   "read_on": "2026-12-27"
  },
@@ -312,10 +312,10 @@
  {
   "state": "New Mexico",
   "code": "NM",
-  "landlord_must": null,
-  "citation": null,
-  "source_url": null,
-  "statute_words": null,
+  "landlord_must": "make the repairs needed to keep the home in a safe condition",
+  "citation": "NMSA section 47-8-20",
+  "source_url": "https://codes.findlaw.com/nm/chapter-47-property-law/nm-st-sect-47-8-20/",
+  "statute_words": "make repairs and do whatever is necessary to put and keep the premises in a safe condition as provided by applicable law and rules and regulations",
   "to_check": null,
   "read_on": "2026-12-27"
  },
@@ -442,10 +442,10 @@
  {
   "state": "Utah",
   "code": "UT",
-  "landlord_must": null,
-  "citation": null,
-  "source_url": null,
-  "statute_words": null,
+  "landlord_must": "maintain the electrical systems, plumbing, heating, and hot and cold water",
+  "citation": "Utah Code section 57-22-4",
+  "source_url": "https://codes.findlaw.com/ut/title-57-real-estate/ut-code-sect-57-22-4/",
+  "statute_words": "maintain electrical systems, plumbing, heating, and hot and cold water",
   "to_check": null,
   "read_on": "2026-12-27"
  },
@@ -492,10 +492,10 @@
  {
   "state": "Wisconsin",
   "code": "WI",
-  "landlord_must": null,
-  "citation": null,
-  "source_url": null,
-  "statute_words": null,
+  "landlord_must": "make the necessary structural repairs, and keep the heating, water and other equipment under the landlord’s control in reasonable repair",
+  "citation": "Wis. Stat. section 704.07",
+  "source_url": "https://docs.legis.wisconsin.gov/statutes/statutes/704/07",
+  "statute_words": "Keep in a reasonable state of repair all equipment under the landlord’s control necessary to supply services that the landlord has expressly or impliedly agreed to furnish to the tenant, such as heat, water, elevator, or air conditioning. … Make all necessary structural repairs.",
   "to_check": null,
   "read_on": "2026-12-27"
  },

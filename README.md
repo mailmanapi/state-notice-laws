@@ -7,7 +7,7 @@ Four tables of U.S. state law, one row for each of the 50 states and D.C. Every 
 | [security-deposit-return](data/security-deposit-return.csv) | How long a landlord has to return a deposit or list what they keep | 51. In Kentucky and Tennessee the law gives no number of days |
 | [rent-increase-notice](data/rent-increase-notice.csv) | How much written notice comes before a rent increase, or before a monthly rental ends | 24 about the rent, 25 about ending a monthly rental |
 | [final-paycheck](data/final-paycheck.csv) | When the last pay is due after being fired and after quitting, and in five states after a layoff or when the business closes | 46 |
-| [landlord-repair-duty](data/landlord-repair-duty.csv) | Which law says a landlord keeps a rental fit to live in | 35 |
+| [landlord-repair-duty](data/landlord-repair-duty.csv) | Which law says a landlord keeps a rental fit to live in | 40 |
 
 Each one is there as CSV and as JSON, with the same fields.
 
