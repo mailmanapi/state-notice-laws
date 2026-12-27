@@ -1,0 +1,461 @@
+[
+ {
+  "state": "Alabama",
+  "code": "AL",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Alaska",
+  "code": "AK",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "AS 34.03.100",
+  "source_url": "https://codes.findlaw.com/ak/title-34-property/ak-st-sect-34-03-100/",
+  "statute_words": "make all repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Arizona",
+  "code": "AZ",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "A.R.S. section 33-1324",
+  "source_url": "https://www.azleg.gov/ars/33/01324.htm",
+  "statute_words": "Make all repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Arkansas",
+  "code": "AR",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "California",
+  "code": "CA",
+  "landlord_must": "keep the home fit to live in and repair what makes it unfit",
+  "citation": "Civil Code section 1941",
+  "source_url": "https://codes.findlaw.com/ca/civil-code/civ-sect-1941/",
+  "statute_words": "The lessor of a building intended for the occupation of human beings must, in the absence of an agreement to the contrary, put it into a condition fit for such occupation, and repair all subsequent dilapidations thereof, which render it untenantable",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Colorado",
+  "code": "CO",
+  "landlord_must": "keep the home fit to live in",
+  "citation": "C.R.S. section 38-12-503",
+  "source_url": "https://codes.findlaw.com/co/title-38-property-real-and-personal/co-rev-st-sect-38-12-503/",
+  "statute_words": "the landlord will maintain the residential premises as fit for human habitation",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Connecticut",
+  "code": "CT",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "Conn. Gen. Stat. section 47a-7",
+  "source_url": "https://www.cga.ct.gov/current/pub/chap_830.htm",
+  "statute_words": "make all repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Delaware",
+  "code": "DE",
+  "landlord_must": "make the repairs needed to keep the home in as good a condition as it was, or should have been, at the start of the tenancy",
+  "citation": "Title 25, section 5305 of the Delaware Code",
+  "source_url": "https://delcode.delaware.gov/title25/c053/index.html",
+  "statute_words": "Make all repairs and arrangements necessary to put and keep the rental unit and the appurtenances thereto in as good a condition as they were, or ought by law or agreement to have been, at the commencement of the tenancy",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "District of Columbia",
+  "code": "DC",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Florida",
+  "code": "FL",
+  "landlord_must": "follow the building, housing and health codes that apply",
+  "citation": "Fla. Stat. section 83.51",
+  "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.51.html",
+  "statute_words": "Comply with the requirements of applicable building, housing, and health codes",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Georgia",
+  "code": "GA",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Hawaii",
+  "code": "HI",
+  "landlord_must": "make the repairs needed to keep the home habitable",
+  "citation": "HRS section 521-42",
+  "source_url": "https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-0042.htm",
+  "statute_words": "Make all repairs and arrangements necessary to put and keep the premises in a habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Idaho",
+  "code": "ID",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Illinois",
+  "code": "IL",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Indiana",
+  "code": "IN",
+  "landlord_must": "follow the health and housing codes that apply",
+  "citation": "Indiana Code section 32-31-8-5",
+  "source_url": "https://codes.findlaw.com/in/title-32-property/in-code-sect-32-31-8-5/",
+  "statute_words": "Comply with all health and housing codes applicable to the rental premises",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Iowa",
+  "code": "IA",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "Iowa Code section 562A.15",
+  "source_url": "https://www.legis.iowa.gov/docs/code/2026/562A.15.pdf",
+  "statute_words": "Make all repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Kansas",
+  "code": "KS",
+  "landlord_must": "follow the building and housing codes that affect health and safety",
+  "citation": "K.S.A. section 58-2553",
+  "source_url": "https://codes.findlaw.com/ks/chapter-58-personal-and-real-property/ks-st-sect-58-2553/",
+  "statute_words": "Comply with the requirements of applicable building and housing codes materially affecting health and safety",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Kentucky",
+  "code": "KY",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Louisiana",
+  "code": "LA",
+  "landlord_must": "make the repairs needed to keep the home suitable to live in, except those that are the tenant’s",
+  "citation": "Civil Code article 2691",
+  "source_url": "https://www.legis.la.gov/legis/Law.aspx?d=109753",
+  "statute_words": "During the lease, the lessor is bound to make all repairs that become necessary to maintain the thing in a condition suitable for the purpose for which it was leased, except those for which the lessee is responsible.",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Maine",
+  "code": "ME",
+  "landlord_must": "keep the home fit to live in",
+  "citation": "Title 14, section 6021 of the Maine Revised Statutes",
+  "source_url": "https://legislature.maine.gov/statutes/14/title14sec6021.html",
+  "statute_words": "covenant and warrant that the dwelling unit is fit for human habitation",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Maryland",
+  "code": "MD",
+  "landlord_must": "repair defects that are a fire hazard or a serious threat to the life, health or safety of the people living there",
+  "citation": "Real Property section 8-211",
+  "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-211",
+  "statute_words": "obligation on landlords to repair and eliminate conditions and defects which constitute, or if not promptly corrected will constitute, a fire hazard or a serious and substantial threat to the life, health, or safety of occupants",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Massachusetts",
+  "code": "MA",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Michigan",
+  "code": "MI",
+  "landlord_must": "keep the home in reasonable repair",
+  "citation": "MCL section 554.139",
+  "source_url": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-554-139.pdf",
+  "statute_words": "To keep the premises in reasonable repair during the term of the lease or license",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Minnesota",
+  "code": "MN",
+  "landlord_must": "keep the home in reasonable repair",
+  "citation": "Minnesota Statutes section 504B.161",
+  "source_url": "https://www.revisor.mn.gov/statutes/cite/504B.161",
+  "statute_words": "to keep the premises and all common areas in reasonable repair during the term of the lease",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Mississippi",
+  "code": "MS",
+  "landlord_must": "follow the building and housing codes that affect health and safety",
+  "citation": "Miss. Code section 89-8-23",
+  "source_url": "https://codes.findlaw.com/ms/title-89-real-and-personal-property/ms-code-sect-89-8-23/",
+  "statute_words": "Comply with the requirements of applicable building and housing codes materially affecting health and safety",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Missouri",
+  "code": "MO",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Montana",
+  "code": "MT",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "MCA section 70-24-303",
+  "source_url": "https://leg.mt.gov/bills/mca/title_0700/chapter_0240/part_0030/section_0030/0700-0240-0030-0030.html",
+  "statute_words": "make repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Nebraska",
+  "code": "NE",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable once they have notice",
+  "citation": "Neb. Rev. Stat. section 76-1419",
+  "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1419",
+  "statute_words": "Make all repairs and do whatever is necessary, after written or actual notice, to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Nevada",
+  "code": "NV",
+  "landlord_must": "keep the home habitable at all times during the tenancy",
+  "citation": "NRS section 118A.290",
+  "source_url": "https://www.leg.state.nv.us/nrs/nrs-118a.html",
+  "statute_words": "The landlord shall at all times during the tenancy maintain the dwelling unit in a habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "New Hampshire",
+  "code": "NH",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "New Jersey",
+  "code": "NJ",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "New Mexico",
+  "code": "NM",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "New York",
+  "code": "NY",
+  "landlord_must": "keep the home fit to live in",
+  "citation": "Real Property Law section 235-b",
+  "source_url": "https://www.nysenate.gov/legislation/laws/RPP/235-B",
+  "statute_words": "are fit for human habitation and for the uses reasonably intended by the parties",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "North Carolina",
+  "code": "NC",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "N.C. Gen. Stat. section 42-42",
+  "source_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html",
+  "statute_words": "Make all repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "North Dakota",
+  "code": "ND",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "N.D.C.C. section 47-16-13.1",
+  "source_url": "https://ndlegis.gov/cencode/t47c16.pdf",
+  "statute_words": "Make all repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Ohio",
+  "code": "OH",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "Ohio Rev. Code section 5321.04",
+  "source_url": "https://codes.ohio.gov/ohio-revised-code/section-5321.04",
+  "statute_words": "Make all repairs and do whatever is reasonably necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Oklahoma",
+  "code": "OK",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "Title 41, section 118 of the Oklahoma Statutes",
+  "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=71767",
+  "statute_words": "Make all repairs and do whatever is necessary to put and keep the tenant's dwelling unit and premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Oregon",
+  "code": "OR",
+  "landlord_must": "keep the home habitable at all times during the tenancy",
+  "citation": "ORS section 90.320",
+  "source_url": "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html",
+  "statute_words": "A landlord shall at all times during the tenancy maintain the dwelling unit in a habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Pennsylvania",
+  "code": "PA",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Rhode Island",
+  "code": "RI",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "R.I. Gen. Laws section 34-18-22",
+  "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-22.htm",
+  "statute_words": "Make all repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "South Carolina",
+  "code": "SC",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "S.C. Code section 27-40-440",
+  "source_url": "https://www.scstatehouse.gov/code/t27c040.php",
+  "statute_words": "make all repairs and do whatever is reasonably necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "South Dakota",
+  "code": "SD",
+  "landlord_must": "keep the home in reasonable repair and fit to live in",
+  "citation": "SDCL section 43-32-8",
+  "source_url": "https://sdlegislature.gov/api/Statutes/43-32-8.html",
+  "statute_words": "the lessor shall keep the premises and all common areas in reasonable repair and fit for human habitation",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Tennessee",
+  "code": "TN",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Texas",
+  "code": "TX",
+  "landlord_must": "make a diligent effort to repair a condition that materially affects the health or safety of an ordinary tenant, once the tenant has given notice and isn’t behind on the rent",
+  "citation": "Property Code section 92.052",
+  "source_url": "https://tcss.legis.texas.gov/resources/PR/htm/PR.92.htm",
+  "statute_words": "A landlord shall make a diligent effort to repair or remedy a condition if:(1) the tenant specifies the condition in a notice to the person to whom or to the place where rent is normally paid",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Utah",
+  "code": "UT",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Vermont",
+  "code": "VT",
+  "landlord_must": "keep the home safe, clean and fit to live in",
+  "citation": "Title 9, section 4457 of the Vermont Statutes",
+  "source_url": "https://legislature.vermont.gov/statutes/section/09/137/04457",
+  "statute_words": "throughout the period of the tenancy, premises that are safe, clean, and fit for human habitation",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Virginia",
+  "code": "VA",
+  "landlord_must": "make the repairs needed to keep the home fit and habitable",
+  "citation": "Va. Code section 55.1-1220",
+  "source_url": "https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1220/",
+  "statute_words": "Make all repairs and do whatever is necessary to put and keep the premises in a fit and habitable condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Washington",
+  "code": "WA",
+  "landlord_must": "keep the home fit to live in",
+  "citation": "RCW 59.18.060",
+  "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.060",
+  "statute_words": "The landlord will at all times during the tenancy keep the premises fit for human habitation",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "West Virginia",
+  "code": "WV",
+  "landlord_must": "keep the home fit and habitable",
+  "citation": "W. Va. Code section 37-6-30",
+  "source_url": "https://code.wvlegislature.gov/37-6-30/",
+  "statute_words": "At the commencement of a tenancy, deliver the dwelling unit and surrounding premises in a fit and habitable condition, and shall thereafter maintain the leased property in such condition",
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Wisconsin",
+  "code": "WI",
+  "landlord_must": null,
+  "citation": null,
+  "source_url": null,
+  "statute_words": null,
+  "read_on": "2026-12-27"
+ },
+ {
+  "state": "Wyoming",
+  "code": "WY",
+  "landlord_must": "keep the home safe, sanitary and fit to live in",
+  "citation": "Wyo. Stat. section 1-21-1202",
+  "source_url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+  "statute_words": "Each owner and his agent renting or leasing a residential rental unit shall maintain that unit in a safe and sanitary condition fit for human habitation",
+  "read_on": "2026-12-27"
+ }
+]
